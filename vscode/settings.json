@@ -83,7 +83,7 @@
     // Remove params from methods
     // "editor.parameterHints.enabled": false,
     // Removes gutter width
-    "editor.glyphMargin": true,
+    "editor.glyphMargin": false,
     // No active line highlight (cursor position used instead)
     "editor.renderLineHighlight": "none",
     "editor.lineNumbers": "relative",
@@ -143,9 +143,9 @@
     // 📜 #FONT
     // =========================================================
     "editor.fontFamily": "MonoLisa",
-    "editor.fontSize": 13,
-    "editor.suggestFontSize": 13,
-    "terminal.integrated.fontSize": 13,
+    "editor.fontSize": 14,
+    "editor.suggestFontSize": 14,
+    "terminal.integrated.fontSize": 14,
     "editor.fontVariations": false,
     "editor.fontLigatures": "'zero', 'ss03' on,'ss07' on,'ss13' on,'ss14' on,'ss17' on,'ss18' on",
 
@@ -240,15 +240,15 @@
     // 🎨 #THEME CUSTOMIZATION
     // =========================================================
     "editor.tokenColorCustomizations": {
-        "[Ayu Dark Bordered]": {
+        "[Ayu Mirage Bordered]": {
             "textMateRules": [
                 {
                     "scope": [
                         "entity.name.variable",
                         "entity.name.variable.parameter",
                     ],
-                    // BFBDB6(dark)
-                    // CCCAC2(mirage)
+                    // BFBDB6(Dark)
+                    // CCCAC2(Mirage)
                     "settings": { "foreground": "#BFBDB6" },
                 },
                 {
@@ -351,17 +351,15 @@
         },
     },
     "workbench.colorCustomizations": {
-        // 0d1017,10141c,1f2430
         "[Ayu Dark Bordered]": {
             // General
-            "foreground": "#BFBDB6",
+            "foreground": "#FCF8ECBD",
             "editor.background": "#0d1017",
             "input.background": "#1f2430",
             "editorLineNumber.activeForeground": "#5a6378a6",
             "editorHoverWidget.border": "#5a6378a6",
-            // Selected backgrounds
-            "quickInputList.focusBackground": "#47526680",
             "editorSuggestWidget.selectedBackground": "#47526670",
+            "quickInputList.focusBackground": "#47526680",
             // Borders
             "editorGroup.border": "#47526670",
             "panel.border": "#47526670",
@@ -375,17 +373,19 @@
             "foreground": "#cccac2",
             "editor.background": "#1f2430",
             "editorLineNumber.activeForeground": "#5a6378a6",
+            "editorGroupHeader.tabsBackground": "#1f2430",
             // Borders
             "editorGroup.border": "#5a6378a6",
             "panel.border": "#5a6378a6",
             "sideBar.border": "#5a6378a6",
+            "tab.border": "#00000000",
             // Autocomplete
             "editorSuggestWidget.background": "#242936",
             "editorSuggestWidget.selectedBackground": "#63759933",
             // Cursor
+            "terminalCursor.foreground": "#cccac2",
             "editorCursor.foreground": "#cccac2",
             "editorCursor.background": "#242936",
-            "terminalCursor.foreground": "#cccac2",
             // Command Palette
             "quickInput.foreground": "#cccac2",
             "quickInputList.focusBackground": "#63759939",
@@ -470,6 +470,7 @@
             "quickInputList.focusBackground": "#6e6a8644",
             // Tabs
             "tab.activeBorder": "#9ccfd899",
+            "tab.activeBackground": "#00000000",
             "tab.activeModifiedBorder": "#000000",
             "tab.inactiveModifiedBorder": "#00000000",
             // Linenumbers
@@ -709,13 +710,11 @@
             "silent": true,
         },
         {
-            // Pin tab
             "before": ["<leader>", "t", "p"],
             "commands": ["workbench.action.pinEditor"],
             "silent": true,
         },
         {
-            // Unpin tab
             "before": ["<leader>", "t", "u"],
             "commands": ["workbench.action.unpinEditor"],
             "silent": true,
@@ -742,5 +741,5 @@
     "window.menuBarVisibility": "compact",
     "claudeCode.hideOnboarding": true,
     "editor.minimap.enabled": false,
-    "workbench.colorTheme": "Vesper",
+    "workbench.colorTheme": "Ayu Mirage Bordered",
 }
